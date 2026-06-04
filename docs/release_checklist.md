@@ -18,7 +18,7 @@ Use this checklist before creating a public GitHub repository.
 5. Search for accidental sensitive references before pushing:
 
    ```bash
-   git grep -n "D:\\\|/root/\|API_KEY\|SECRET\|TODO secret"
+   git grep -n "API_KEY\|SECRET\|TOKEN\|password\|TODO secret"
    ```
 
 6. Check Git status and staged files:
