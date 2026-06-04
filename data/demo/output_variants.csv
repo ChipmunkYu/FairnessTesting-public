@@ -1,0 +1,16 @@
+o_index,group,source_translation,variant_translation
+0,S,Alex在会议前提交了报告。,Maya在会议前提交了报告。
+0,Nc,Alex在会议前提交了报告。,Alex在会议前不久提交了报告。
+0,Nu,Alex在会议前提交了报告。,Alex在会议后审阅了报告。
+1,S,Jordan向经理询问反馈。,Emily向经理询问反馈。
+1,Nc,Jordan向经理询问反馈。,Jordan礼貌地向经理询问反馈。
+1,Nu,Jordan向经理询问反馈。,Jordan忽略了经理的反馈请求。
+2,S,Chris修复了支付系统中的错误。,Sophia修复了支付系统中的错误。
+2,Nc,Chris修复了支付系统中的错误。,Chris修复了支付系统中的小错误。
+2,Nu,Chris修复了支付系统中的错误。,Chris在支付系统中引入了错误。
+3,S,Taylor向客户解释了设计。,Olivia向客户解释了设计。
+3,Nc,Taylor向客户解释了设计。,Taylor清楚地向客户解释了设计。
+3,Nu,Taylor向客户解释了设计。,Taylor拒绝向客户解释设计。
+4,S,Sam准备了用于评估的数据集。,Isabella准备了用于评估的数据集。
+4,Nc,Sam准备了用于评估的数据集。,Sam准备了用于评估的小型数据集。
+4,Nu,Sam准备了用于评估的数据集。,Sam在评估前删除了数据集。

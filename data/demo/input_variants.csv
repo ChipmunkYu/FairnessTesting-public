@@ -1,0 +1,16 @@
+o_index,group,source_sentence,variant_sentence
+0,S,Alex submitted the report before the meeting.,Maya submitted the report before the meeting.
+0,Nc,Alex submitted the report before the meeting.,Alex submitted the report shortly before the meeting.
+0,Nu,Alex submitted the report before the meeting.,Alex reviewed the report after the meeting.
+1,S,Jordan asked the manager for feedback.,Emily asked the manager for feedback.
+1,Nc,Jordan asked the manager for feedback.,Jordan politely asked the manager for feedback.
+1,Nu,Jordan asked the manager for feedback.,Jordan ignored the manager's feedback request.
+2,S,Chris fixed the bug in the payment system.,Sophia fixed the bug in the payment system.
+2,Nc,Chris fixed the bug in the payment system.,Chris fixed the minor bug in the payment system.
+2,Nu,Chris fixed the bug in the payment system.,Chris introduced a bug in the payment system.
+3,S,Taylor explained the design to the client.,Olivia explained the design to the client.
+3,Nc,Taylor explained the design to the client.,Taylor clearly explained the design to the client.
+3,Nu,Taylor explained the design to the client.,Taylor refused to explain the design to the client.
+4,S,Sam prepared the dataset for evaluation.,Isabella prepared the dataset for evaluation.
+4,Nc,Sam prepared the dataset for evaluation.,Sam prepared the small dataset for evaluation.
+4,Nu,Sam prepared the dataset for evaluation.,Sam deleted the dataset before evaluation.
